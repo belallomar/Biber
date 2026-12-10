@@ -237,3 +237,11 @@ python Vision_RL/rl_navigation_env.py
 * **Camera Focal Length Calibration:** `FOCAL_LENGTH = 700` and `CLASS_WIDTHS` in `detect_distance.py` are nominal defaults; calibrate `FOCAL_LENGTH` using a target at a known distance ($f = \frac{W_{\text{px}} \times D}{W_{\text{real}}}$) for exact physical centimeter readings.
 * **Simulated vs. Physical Actuators:** The Unity simulation models self-balancing stability and lateral LiDAR thresholds at the behavioral/navigational layer; deploying onto physical hardware requires pairing `BikeController` commands with low-level IMU balance control and hardware LiDAR CAN/UART drivers.
 * **Demand Forecasting Integration:** `Station.cs` currently simulates stochastic demand fluctuations (`[0, 5]`) for real-time fleet testing (currently clamped via `Mathf.Clamp01` in `Update()`) and exposes the interface to plug in historical hourly demand forecasting models.
+
+---
+
+
+---
+
+## 11. For More Knowledge 
+you can read our paper on the subject at ![Article](https://jocc.journals.ekb.eg/article_521598.html)
