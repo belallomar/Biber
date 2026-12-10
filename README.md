@@ -158,7 +158,7 @@ $$\text{Reward}(s) = 0.4 \cdot \text{Demand}(s) + 0.6 \cdot \left(1 - \frac{\tex
 ---
 
 ## 7. Simulation Walkthrough (Demo Reference)
-In the recorded Unity simulation (![Last_trial.mp4](Project%20Images/6.jpeg)):
+In the recorded Unity simulation (![Last_trial.mp4](Last_trial.mp4)):
 1. **00:00 – 00:04 (Autonomous Pickup):** The bike starts at its initial spawn point with `Battery: 100.00`, computes an `A*` path along the segmented Google Maps street grid (visualized on the bottom-left minimap), and stops beside the waiting pedestrian. The pedestrian walks to the bike and mounts (`Human is now mounted. Bike will start moving.`).
 2. **00:05 – 00:22 (Urban Navigation & Telemetry):** The mounted bike navigates intersections and turns using `NavMeshAgent` while `BikeSteeringAnimator` turns the front handlebars and `BikeController` tracks real-time battery drain and station demands (`st1`, `st2`, `st3`).
 3. **00:23 – 00:26 (Dynamic Car Avoidance):** A red sedan and silver car cross the bike's path ahead. The forward obstacle detector triggers `Rerouting around obstacle`, steering smoothly around the vehicles before logging `Path is now clear, returning to final target`.
