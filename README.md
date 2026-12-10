@@ -1,3 +1,4 @@
+## [Project Images/6.jpeg]
 # BIBER — The Bike's Brain (Autonomous Micro-Mobility & Hive-Mind Fleet Simulation)
 
 **BIBER** is a full-stack autonomous electric bicycle and smart-fleet ecosystem combining a **Unity 3D urban digital twin**, **A\* / NavMesh pathfinding**, **YOLOv9 monocular vision**, **360° side-impact LiDAR safety interlocks**, and a **centralized Hive-Mind fleet dispatch & predictive station-rebalancing engine**, paired with a companion rider mobile application.
