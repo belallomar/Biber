@@ -244,4 +244,4 @@ python Vision_RL/rl_navigation_env.py
 ---
 
 ## 11. For More Knowledge 
-you can read our paper on the subject at ![Article](https://jocc.journals.ekb.eg/article_521598.html)
+you can read our paper on the subject at ([article](https://jocc.journals.ekb.eg/article_521598.html))
