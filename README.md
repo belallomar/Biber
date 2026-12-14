@@ -1,4 +1,3 @@
-[biber_readme_with_2d_hive_mind_simulation.md](https://github.com/user-attachments/files/36300964/biber_readme_with_2d_hive_mind_simulation.md)
 ![Biber_Real_Bike_Image](Project%20Images/6.jpeg)
 # BIBER — The Bike's Brain (Autonomous Micro-Mobility & Hive-Mind Fleet Simulation)
 
@@ -130,7 +129,7 @@ In physical deployment, the bicycle carries a **side-scanning LiDAR** alongside 
 ---
 
 ## 6. The Hive Mind: Multi-Bike Dispatch, Battery Relay & Predictive Rebalancing
-
+[biber_readme_with_2d_hive_mind_simulation.md](https://github.com/user-attachments/files/36300964/biber_readme_with_2d_hive_mind_simulation.md)
 BIBER is designed to scale from a single autonomous vehicle to a **multi-bike, multi-station urban swarm ("Hive Mind")** governed by four operational rules:
 
 ### 1. Optimal Fleet Dispatch
