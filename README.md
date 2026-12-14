@@ -81,7 +81,7 @@ Instead of hand-modeling fictional streets, the simulation environment is genera
 ---
 
 ## 4. Autonomous Bike Control, Kinematics & Navigation (Unity C#)
-![Biber_simulation on unity](Project%20Images/Screenshot 2026-12-14 043609.png)
+![Biber_simulation on unity](Project%20Images/unity_biber_image)
 Because physical self-balancing control hardware (flywheel / steering-torque stabilization) is abstracted at the simulation layer, the Unity bike prefab is configured as a **self-stabilized autonomous vehicle** driven by modular C# controllers.
 
 ### Core Unity Scripts
